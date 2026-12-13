@@ -12,6 +12,12 @@ See |ale-write-good-options|
 
 
 ===============================================================================
+misspellings                                           *ale-latex-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 textlint                                                   *ale-latex-textlint*
 
 See |ale-text-textlint|

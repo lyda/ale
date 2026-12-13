@@ -1,0 +1,27 @@
+Before:
+  Save g:ale_misspellings_executable
+  Save g:ale_misspellings_options
+
+  unlet! g:ale_misspellings_executable
+  unlet! g:ale_misspellings_options
+
+  runtime autoload/ale/fixers/misspellings.vim
+
+After:
+  Restore
+
+Execute(The misspellings fixer should use the defaults):
+  AssertEqual
+  \ {'command': ale#Escape('misspellings') . ' --fix --stdin-filename %s -'},
+  \ ale#fixers#misspellings#Fix(bufnr(''))
+
+Execute(The misspellings fixer should use the executable and options):
+  let g:ale_misspellings_executable = '/usr/local/bin/misspellings'
+  let g:ale_misspellings_options = '--no-config'
+
+  AssertEqual
+  \ {
+  \   'command': ale#Escape('/usr/local/bin/misspellings')
+  \     . ' --no-config --fix --stdin-filename %s -',
+  \ },
+  \ ale#fixers#misspellings#Fix(bufnr(''))

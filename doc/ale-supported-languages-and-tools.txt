@@ -17,6 +17,7 @@ Notes:
   * `cspell`
   * `gcc`
   * `gnatpp`
+  * `misspellings`
 * Ansible
   * `ansible-language-server`
   * `ansible-lint`!!
@@ -30,6 +31,7 @@ Notes:
   * `alex`
   * `cspell`
   * `languagetool`!!
+  * `misspellings`
   * `proselint`
   * `redpen`
   * `textlint`
@@ -52,6 +54,7 @@ Notes:
   * `bashate`
   * `cspell`
   * `language-server`
+  * `misspellings`
   * `shell` (-n flag)
   * `shellcheck`
   * `shfmt`
@@ -85,6 +88,7 @@ Notes:
   * `cspell`
   * `flawfinder`
   * `gcc` (`cc`)
+  * `misspellings`
   * `uncrustify`
 * C#
   * `clang-format`
@@ -94,6 +98,7 @@ Notes:
   * dprint
   * `mcs`
   * `mcsc`!!
+  * `misspellings`
   * `uncrustify`
 * C++ (filetype cpp)
   * `astyle`
@@ -110,6 +115,7 @@ Notes:
   * `cspell`
   * `flawfinder`
   * `gcc` (`cc`)
+  * `misspellings`
   * `uncrustify`
 * C3
   * `c3lsp`
@@ -143,6 +149,7 @@ Notes:
   * `csslint`
   * dprint
   * `fecs`
+  * `misspellings`
   * `prettier`
   * `stylelint`
 * Cucumber
@@ -199,6 +206,7 @@ Notes:
   * `elixir-ls`
   * `expert`
   * `lexical`
+  * `misspellings`
   * `mix`!!
 * Elm
   * `elm-format`
@@ -257,6 +265,7 @@ Notes:
   * `gopls`
   * `gosimple`!!
   * `gotype`!!
+  * `misspellings`
   * `revive`!!
   * `staticcheck`!!
 * Go HTML Templates
@@ -291,6 +300,7 @@ Notes:
   * `hindent`
   * `hlint`
   * `hls`
+  * `misspellings`
   * `ormolu`
   * `stack-build`!!
   * `stack-ghc`
@@ -309,6 +319,7 @@ Notes:
   * `fecs`
   * `html-beautify`
   * `htmlhint`
+  * `misspellings`
   * `prettier`
   * `proselint`
   * `rustywind`
@@ -342,6 +353,7 @@ Notes:
   * `google-java-format`
   * `javac`
   * `javalsp`
+  * `misspellings`
   * `uncrustify`
 * JavaScript
   * `biome`
@@ -354,6 +366,7 @@ Notes:
   * `flow`
   * `jscs`
   * `jshint`
+  * `misspellings`
   * `prettier`
   * `prettier-eslint`
   * `prettier-standard`
@@ -375,6 +388,7 @@ Notes:
   * `jq`
   * `json.tool`
   * `jsonlint`
+  * `misspellings`
   * `prettier`
   * `spectral`
 * JSON5
@@ -397,6 +411,7 @@ Notes:
   * `chktex`
   * `cspell`
   * `lacheck`
+  * `misspellings`
   * `proselint`
   * `redpen`
   * `tex-fmt`
@@ -422,6 +437,7 @@ Notes:
   * `luac`
   * `luacheck`
   * `luafmt`
+  * `misspellings`
   * `selene`
   * `stylua`
 * Mail
@@ -442,6 +458,7 @@ Notes:
   * `marksman`
   * `mdformat`
   * `mdl`
+  * `misspellings`
   * `pandoc`
   * `prettier`
   * `proselint`
@@ -527,6 +544,7 @@ Notes:
   * dprint
   * `intelephense`
   * `langserver`
+  * `misspellings`
   * `phan`
   * `php -l`
   * `php-cs-fixer`
@@ -551,6 +569,7 @@ Notes:
   * `ponyc`
 * PowerShell
   * `cspell`
+  * `misspellings`
   * `powershell`
   * `psscriptanalyzer`
 * Prolog
@@ -582,6 +601,7 @@ Notes:
   * `flake8`
   * `flakehell`
   * `isort`
+  * `misspellings`
   * `mypy`
   * `prospector`!!
   * `pycln`
@@ -623,6 +643,7 @@ Notes:
   * `refmt`
 * Rego
   * `cspell`
+  * `misspellings`
   * `opacheck`
   * `opafmt`
 * ReScript
@@ -633,6 +654,7 @@ Notes:
 * reStructuredText
   * `alex`
   * `cspell`
+  * `misspellings`
   * `proselint`
   * `redpen`
   * `rstcheck`
@@ -651,6 +673,7 @@ Notes:
   * `brakeman`!!
   * `cspell`
   * `debride`
+  * `misspellings`
   * `packwerk`!!
   * `prettier`
   * `rails_best_practices`!!
@@ -667,6 +690,7 @@ Notes:
 * Rust
   * `cargo`!!
   * `cspell`
+  * `misspellings`
   * `rls`
   * `rust-analyzer`
   * `rustc` (see |ale-integration-rust|)
@@ -681,6 +705,7 @@ Notes:
   * `cspell`
   * `fsc`
   * `metals`
+  * `misspellings`
   * `sbtserver`
   * `scalac`
   * `scalafmt`
@@ -719,6 +744,7 @@ Notes:
 * Swift
   * Apple `swift-format`
   * `cspell`
+  * `misspellings`
   * `sourcekit-lsp`
   * `swiftformat`
   * `swiftlint`
@@ -738,12 +764,14 @@ Notes:
 * Texinfo
   * `alex`
   * `cspell`
+  * `misspellings`
   * `proselint`
   * `write-good`
 * Text^
   * `alex`
   * `cspell`
   * `languagetool`!!
+  * `misspellings`
   * `proselint`
   * `redpen`
   * `textlint`
@@ -764,6 +792,7 @@ Notes:
   * `dprint`
   * `eslint`
   * `fecs`
+  * `misspellings`
   * `prettier`
   * `standard`
   * `tslint`
@@ -802,6 +831,7 @@ Notes:
 * Vue
   * `cspell`
   * `dprint`
+  * `misspellings`
   * `prettier`
   * `vls`
   * `volar`
@@ -810,6 +840,7 @@ Notes:
 * XHTML
   * `alex`
   * `cspell`
+  * `misspellings`
   * `proselint`
   * `write-good`
 * XML

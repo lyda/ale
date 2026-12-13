@@ -256,6 +256,12 @@ g:ale_javascript_jshint_use_global
 
 
 ===============================================================================
+misspellings                                      *ale-javascript-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 prettier                                              *ale-javascript-prettier*
 
                                    *ale-options.javascript_prettier_executable*

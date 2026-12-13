@@ -144,6 +144,11 @@ let s:default_registry = {
 \       'suggested_filetypes': ['http', 'rest'],
 \       'description': 'Fix http and rest files with kulala_fmt.',
 \   },
+\   'misspellings': {
+\       'function': 'ale#fixers#misspellings#Fix',
+\       'suggested_filetypes': [],
+\       'description': 'Correct misspellings that have one obvious correction.',
+\   },
 \   'tidy': {
 \       'function': 'ale#fixers#tidy#Fix',
 \       'suggested_filetypes': ['html'],

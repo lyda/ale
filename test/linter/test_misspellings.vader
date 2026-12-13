@@ -1,0 +1,24 @@
+Before:
+  Save g:ale_misspellings_executable
+  Save g:ale_misspellings_options
+
+  unlet! g:ale_misspellings_executable
+  unlet! g:ale_misspellings_options
+
+  call ale#assert#SetUpLinterTest('python', 'misspellings')
+
+After:
+  Restore
+
+  call ale#assert#TearDownLinterTest()
+
+Execute(The default command should be correct):
+  AssertLinter 'misspellings',
+  \ ale#Escape('misspellings') . ' --stdin-filename %s -'
+
+Execute(The executable and options should be configurable):
+  let g:ale_misspellings_executable = '/usr/local/bin/misspellings'
+  let g:ale_misspellings_options = '--no-config'
+
+  AssertLinter '/usr/local/bin/misspellings',
+  \ ale#Escape('/usr/local/bin/misspellings') . ' --no-config --stdin-filename %s -'

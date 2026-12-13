@@ -719,6 +719,12 @@ g:ale_python_isort_auto_uv
 
 
 ===============================================================================
+misspellings                                          *ale-python-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 mypy                                                          *ale-python-mypy*
 
 The minimum supported version of mypy that ALE supports is v0.4.4. This is

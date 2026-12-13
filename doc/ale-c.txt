@@ -542,6 +542,12 @@ g:ale_c_flawfinder_error_severity
 
 
 ===============================================================================
+misspellings                                               *ale-c-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 uncrustify                                                   *ale-c-uncrustify*
 
                                           *ale-options.c_uncrustify_executable*

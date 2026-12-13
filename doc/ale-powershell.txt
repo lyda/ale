@@ -9,6 +9,12 @@ See |ale-cspell-options|
 
 
 ===============================================================================
+misspellings                                      *ale-powershell-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 powershell                                          *ale-powershell-powershell*
 
                                  *ale-options.powershell_powershell_executable*

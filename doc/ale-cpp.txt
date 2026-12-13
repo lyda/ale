@@ -471,6 +471,12 @@ g:ale_cpp_flawfinder_options
 
 
 ===============================================================================
+misspellings                                             *ale-cpp-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 uncrustify                                                 *ale-cpp-uncrustify*
 
 See |ale-c-uncrustify| for information about the available options.

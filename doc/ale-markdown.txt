@@ -258,6 +258,12 @@ g:ale_markdown_mdl_options
 
 
 ===============================================================================
+misspellings                                        *ale-markdown-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 pandoc                                                    *ale-markdown-pandoc*
 
                                        *ale-options.markdown_pandoc_executable*

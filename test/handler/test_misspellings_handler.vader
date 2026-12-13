@@ -1,0 +1,23 @@
+Execute(The misspellings handler should handle misspellings output):
+  AssertEqual
+  \ [
+  \   {
+  \     'lnum': 3,
+  \     'col': 12,
+  \     'end_col': 20,
+  \     'type': 'W',
+  \     'text': 'efficency -> "efficiency"',
+  \   },
+  \   {
+  \     'lnum': 7,
+  \     'col': 1,
+  \     'end_col': 6,
+  \     'type': 'W',
+  \     'text': 'wether -> "weather","whether"',
+  \   },
+  \ ],
+  \ ale#handlers#misspellings#Handle(bufnr(''), [
+  \   '/home/user/cat.c:3:12: efficency -> "efficiency"',
+  \   'cat.c:7:1: wether -> "weather","whether"',
+  \   'WARNING: cat.c: skipped, not UTF-8',
+  \ ])

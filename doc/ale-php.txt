@@ -46,6 +46,12 @@ g:ale_php_langserver_use_global
 
 
 ===============================================================================
+misspellings                                             *ale-php-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 phan                                                             *ale-php-phan*
 
 WARNING: please use the phan_client linter if you have an configuration file

@@ -129,6 +129,12 @@ g:ale_lua_luafmt_options
 
 
 ===============================================================================
+misspellings                                             *ale-lua-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 selene                                                         *ale-lua-selene*
 
                                             *ale-options.lua_selene_executable*

@@ -375,6 +375,12 @@ g:ale_go_govet_options
 
 
 ===============================================================================
+misspellings                                              *ale-go-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 revive                                                          *ale-go-revive*
 
                                              *ale-options.go_revive_executable*

@@ -57,6 +57,12 @@ them reads `./.fecsrc` as the default configuration file. See:
 
 
 ===============================================================================
+misspellings                                             *ale-css-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 prettier                                                     *ale-css-prettier*
 
 See |ale-javascript-prettier| for information about the available options.

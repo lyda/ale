@@ -27,6 +27,7 @@ formatting.
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [gcc](https://gcc.gnu.org)
   * [gnatpp](https://docs.adacore.com/gnat_ugn-docs/html/gnat_ugn/gnat_ugn/gnat_utility_programs.html#the-gnat-pretty-printer-gnatpp) :floppy_disk:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
 * Ansible
   * [ansible-language-server](https://github.com/ansible/ansible-language-server/)
   * [ansible-lint](https://github.com/willthames/ansible-lint) :floppy_disk:
@@ -40,6 +41,7 @@ formatting.
   * [alex](https://github.com/get-alex/alex)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [languagetool](https://languagetool.org/) :floppy_disk: :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [proselint](http://proselint.com/)
   * [redpen](http://redpen.cc/)
   * [textlint](https://textlint.github.io/)
@@ -62,6 +64,7 @@ formatting.
   * [bashate](https://github.com/openstack/bashate)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [language-server](https://github.com/mads-hartmann/bash-language-server)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * shell [-n flag](https://www.gnu.org/software/bash/manual/bash.html#index-set)
   * [shellcheck](https://www.shellcheck.net/)
   * [shfmt](https://github.com/mvdan/sh)
@@ -95,6 +98,7 @@ formatting.
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [flawfinder](https://www.dwheeler.com/flawfinder/)
   * [gcc](https://gcc.gnu.org/)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [uncrustify](https://github.com/uncrustify/uncrustify)
 * C#
   * [clang-format](https://clang.llvm.org/docs/ClangFormat.html)
@@ -104,6 +108,7 @@ formatting.
   * [dprint](https://dprint.dev)
   * [mcs](http://www.mono-project.com/docs/about-mono/languages/csharp/) see:`help ale-cs-mcs` for details
   * [mcsc](http://www.mono-project.com/docs/about-mono/languages/csharp/) :floppy_disk: see:`help ale-cs-mcsc` for details and configuration
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [uncrustify](https://github.com/uncrustify/uncrustify)
 * C++ (filetype cpp)
   * [astyle](http://astyle.sourceforge.net/)
@@ -120,6 +125,7 @@ formatting.
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [flawfinder](https://www.dwheeler.com/flawfinder/)
   * [gcc](https://gcc.gnu.org/)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [uncrustify](https://github.com/uncrustify/uncrustify)
 * C3
   * [c3lsp](https://github.com/pherrymason/c3-lsp) :speech_balloon:
@@ -153,6 +159,7 @@ formatting.
   * [csslint](http://csslint.net/)
   * [dprint](https://dprint.dev)
   * [fecs](http://fecs.baidu.com/)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [prettier](https://github.com/prettier/prettier)
   * [stylelint](https://github.com/stylelint/stylelint)
 * Cucumber
@@ -209,6 +216,7 @@ formatting.
   * [elixir-ls](https://github.com/elixir-lsp/elixir-ls) :warning: :speech_balloon:
   * [expert](https://github.com/elixir-lang/expert) :warning: :speech_balloon:
   * [lexical](https://github.com/lexical-lsp/lexical) :warning: :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [mix](https://hexdocs.pm/mix/Mix.html) :warning: :floppy_disk:
 * Elm
   * [elm-format](https://github.com/avh4/elm-format)
@@ -267,6 +275,7 @@ formatting.
   * [gopls](https://github.com/golang/tools/blob/master/gopls/README.md) :speech_balloon:
   * [gosimple](https://staticcheck.io/changes/2019.2/#deprecated) :warning: :floppy_disk: :speech_balloon:
   * [gotype](https://godoc.org/golang.org/x/tools/cmd/gotype) :warning: :floppy_disk: :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [revive](https://github.com/mgechev/revive) :warning: :floppy_disk:
   * [staticcheck](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) :warning: :floppy_disk: :speech_balloon:
 * Go HTML Templates
@@ -301,6 +310,7 @@ formatting.
   * [hindent](https://hackage.haskell.org/package/hindent)
   * [hlint](https://hackage.haskell.org/package/hlint)
   * [hls](https://github.com/haskell/haskell-language-server)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [ormolu](https://github.com/tweag/ormolu)
   * [stack-build](https://haskellstack.org/) :floppy_disk:
   * [stack-ghc](https://haskellstack.org/)
@@ -319,6 +329,7 @@ formatting.
   * [fecs](http://fecs.baidu.com/)
   * [html-beautify](https://beautifier.io/)
   * [htmlhint](http://htmlhint.com/)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [prettier](https://github.com/prettier/prettier)
   * [proselint](http://proselint.com/)
   * [rustywind](https://github.com/avencera/rustywind)
@@ -352,6 +363,7 @@ formatting.
   * [google-java-format](https://github.com/google/google-java-format)
   * [javac](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
   * [javalsp](https://github.com/georgewfraser/vscode-javac) :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [uncrustify](https://github.com/uncrustify/uncrustify)
 * JavaScript
   * [biome](https://biomejs.dev/)
@@ -364,6 +376,7 @@ formatting.
   * [flow](https://flowtype.org/) :speech_balloon:
   * [jscs](https://jscs-dev.github.io/)
   * [jshint](http://jshint.com/)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [prettier](https://github.com/prettier/prettier)
   * [prettier-eslint](https://github.com/prettier/prettier-eslint-cli)
   * [prettier-standard](https://github.com/sheerun/prettier-standard)
@@ -385,6 +398,7 @@ formatting.
   * [jq](https://stedolan.github.io/jq/) :warning:
   * [json.tool](https://docs.python.org/3/library/json.html#module-json.tool) :warning:
   * [jsonlint](https://github.com/zaach/jsonlint)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [prettier](https://github.com/prettier/prettier)
   * [spectral](https://github.com/stoplightio/spectral)
 * JSON5
@@ -407,6 +421,7 @@ formatting.
   * [chktex](http://www.nongnu.org/chktex/)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [lacheck](https://www.ctan.org/pkg/lacheck)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [proselint](http://proselint.com/)
   * [redpen](http://redpen.cc/)
   * [tex-fmt](https://github.com/WGUNDERWOOD/tex-fmt)
@@ -432,6 +447,7 @@ formatting.
   * [luac](https://www.lua.org/manual/5.1/luac.html)
   * [luacheck](https://github.com/mpeterv/luacheck)
   * [luafmt](https://github.com/trixnz/lua-fmt)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [selene](https://github.com/Kampfkarren/selene)
   * [stylua](https://github.com/johnnymorganz/stylua)
 * Mail
@@ -452,6 +468,7 @@ formatting.
   * [marksman](https://github.com/artempyanykh/marksman) :speech_balloon:
   * [mdformat](https://github.com/hukkin/mdformat)
   * [mdl](https://github.com/mivok/markdownlint)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [pandoc](https://pandoc.org)
   * [prettier](https://github.com/prettier/prettier)
   * [proselint](http://proselint.com/)
@@ -537,6 +554,7 @@ formatting.
   * [dprint](https://dprint.dev)
   * [intelephense](https://github.com/bmewburn/intelephense-docs) :speech_balloon:
   * [langserver](https://github.com/felixfbecker/php-language-server) :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [phan](https://github.com/phan/phan) see `:help ale-php-phan` to instructions :speech_balloon:
   * [php -l](https://secure.php.net/)
   * [php-cs-fixer](https://cs.symfony.com)
@@ -561,6 +579,7 @@ formatting.
   * [ponyc](https://github.com/ponylang/ponyc)
 * PowerShell
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [powershell](https://github.com/PowerShell/PowerShell)
   * [psscriptanalyzer](https://github.com/PowerShell/PSScriptAnalyzer)
 * Prolog
@@ -592,6 +611,7 @@ formatting.
   * [flake8](http://flake8.pycqa.org/en/latest/)
   * [flakehell](https://github.com/flakehell/flakehell)
   * [isort](https://github.com/timothycrosley/isort)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [mypy](http://mypy-lang.org/)
   * [prospector](https://github.com/PyCQA/prospector) :warning: :floppy_disk:
   * [pycln](https://github.com/hadialqattan/pycln)
@@ -633,6 +653,7 @@ formatting.
   * [refmt](https://github.com/reasonml/reason-cli)
 * Rego
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [opacheck](https://www.openpolicyagent.org/docs/latest/cli/#opa-check)
   * [opafmt](https://www.openpolicyagent.org/docs/latest/cli/#opa-fmt)
 * ReScript
@@ -643,6 +664,7 @@ formatting.
 * reStructuredText
   * [alex](https://github.com/get-alex/alex)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [proselint](http://proselint.com/)
   * [redpen](http://redpen.cc/)
   * [rstcheck](https://github.com/myint/rstcheck)
@@ -661,6 +683,7 @@ formatting.
   * [brakeman](http://brakemanscanner.org/) :floppy_disk:
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [debride](https://github.com/seattlerb/debride)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [packwerk](https://github.com/Shopify/packwerk) :floppy_disk:
   * [prettier](https://github.com/prettier/plugin-ruby)
   * [rails_best_practices](https://github.com/flyerhzm/rails_best_practices) :floppy_disk:
@@ -677,6 +700,7 @@ formatting.
 * Rust
   * [cargo](https://github.com/rust-lang/cargo) :floppy_disk: (see `:help ale-integration-rust` for configuration instructions) :speech_balloon:
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [rls](https://github.com/rust-lang-nursery/rls) :warning:
   * [rust-analyzer](https://github.com/rust-analyzer/rust-analyzer) :warning:
   * [rustc](https://www.rust-lang.org/) :warning:
@@ -691,6 +715,7 @@ formatting.
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [fsc](https://www.scala-lang.org/old/sites/default/files/linuxsoft_archives/docu/files/tools/fsc.html) :speech_balloon:
   * [metals](https://scalameta.org/metals/) :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [sbtserver](https://www.scala-sbt.org/1.x/docs/sbt-server.html)
   * [scalac](http://scala-lang.org)
   * [scalafmt](https://scalameta.org/scalafmt/)
@@ -729,6 +754,7 @@ formatting.
 * Swift
   * [Apple swift-format](https://github.com/apple/swift-format)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [sourcekit-lsp](https://github.com/apple/sourcekit-lsp) :speech_balloon:
   * [swiftformat](https://github.com/nicklockwood/SwiftFormat)
   * [swiftlint](https://github.com/realm/SwiftLint)
@@ -748,12 +774,14 @@ formatting.
 * Texinfo
   * [alex](https://github.com/get-alex/alex)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [proselint](http://proselint.com/)
   * [write-good](https://github.com/btford/write-good)
 * Text
   * [alex](https://github.com/get-alex/alex) :warning:
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [languagetool](https://languagetool.org/) :floppy_disk: :speech_balloon:
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [proselint](http://proselint.com/) :warning:
   * [redpen](http://redpen.cc/) :warning:
   * [textlint](https://textlint.github.io/) :warning:
@@ -774,6 +802,7 @@ formatting.
   * [dprint](https://dprint.dev/)
   * [eslint](http://eslint.org/)
   * [fecs](http://fecs.baidu.com/)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [prettier](https://github.com/prettier/prettier)
   * [standard](http://standardjs.com/)
   * [tslint](https://github.com/palantir/tslint)
@@ -812,6 +841,7 @@ formatting.
 * Vue
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
   * [dprint](https://dprint.dev)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [prettier](https://github.com/prettier/prettier)
   * [vls](https://github.com/vuejs/vetur/tree/master/server) :speech_balloon:
   * [volar](https://github.com/johnsoncodehk/volar)
@@ -820,6 +850,7 @@ formatting.
 * XHTML
   * [alex](https://github.com/get-alex/alex)
   * [cspell](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
+  * [misspellings](https://git.lyda.ie/pub/misspell-check)
   * [proselint](http://proselint.com/)
   * [write-good](https://github.com/btford/write-good)
 * XML

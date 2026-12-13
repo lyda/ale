@@ -59,6 +59,12 @@ g:ale_ruby_debride_options
 
 
 ===============================================================================
+misspellings                                            *ale-ruby-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 packwerk                                                    *ale-ruby-packwerk*
 
                                          *ale-options.ruby_packwerk_executable*

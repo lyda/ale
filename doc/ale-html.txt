@@ -149,6 +149,12 @@ g:ale_html_htmlhint_use_global
 
 
 ===============================================================================
+misspellings                                            *ale-html-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 prettier                                                    *ale-html-prettier*
 
 See |ale-javascript-prettier| for information about the available options.

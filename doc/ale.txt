@@ -30,10 +30,11 @@ CONTENTS                                                         *ale-contents*
     7.2 Options for cspell................|ale-cspell-options|
     7.3 Options for dprint................|ale-dprint-options|
     7.4 Options for languagetool..........|ale-languagetool-options|
-    7.5 Options for write-good............|ale-write-good-options|
-    7.6 Options for redpen................|ale-redpen-options|
-    7.7 Options for vale..................|ale-vale-options|
-    7.8 Other Linter/Fixer Options........|ale-other-integration-options|
+    7.5 Options for misspellings..........|ale-misspellings-options|
+    7.6 Options for write-good............|ale-write-good-options|
+    7.7 Options for redpen................|ale-redpen-options|
+    7.8 Options for vale..................|ale-vale-options|
+    7.9 Other Linter/Fixer Options........|ale-other-integration-options|
   8. Commands/Keybinds....................|ale-commands|
   9. API..................................|ale-api|
   10. Special Thanks......................|ale-special-thanks|
@@ -3330,7 +3331,36 @@ g:ale_languagetool_options
 
 
 -------------------------------------------------------------------------------
-7.5. Options for write-good                            *ale-write-good-options*
+7.5. Options for misspellings                        *ale-misspellings-options*
+
+`misspellings` looks for common misspellings in source code and other text.
+Its options are shared between all filetypes, and the `misspellings` fixer,
+which corrects the misspellings that have one obvious correction, uses them
+too. See https://git.lyda.ie/pub/misspell-check
+
+                                          *ale-options.misspellings_executable*
+                                                *g:ale_misspellings_executable*
+                                                *b:ale_misspellings_executable*
+misspellings_executable
+g:ale_misspellings_executable
+  Type: |String|
+  Default: `'misspellings'`
+
+  The executable to run.
+
+                                             *ale-options.misspellings_options*
+                                                   *g:ale_misspellings_options*
+                                                   *b:ale_misspellings_options*
+misspellings_options
+g:ale_misspellings_options
+  Type: |String|
+  Default: `''`
+
+  This variable can be set to pass additional options to `misspellings`.
+
+
+-------------------------------------------------------------------------------
+7.6. Options for write-good                            *ale-write-good-options*
 
 The options for `write-good` are shared between all filetypes, so options can
 be configured once.
@@ -3367,7 +3397,7 @@ g:ale_writegood_use_global
 
 
 -------------------------------------------------------------------------------
-7.6. Options for redpen                                    *ale-redpen-options*
+7.7. Options for redpen                                    *ale-redpen-options*
 
 The options for `redpen` are shared between all filetypes, so options can
 be configured once.
@@ -3384,7 +3414,7 @@ g:ale_redpen_options
 
 
 -------------------------------------------------------------------------------
-7.7. Options for vale                                        *ale-vale-options*
+7.8. Options for vale                                        *ale-vale-options*
 
   The following options can be used to configure the `vale` linter for text
   files.
@@ -3408,7 +3438,7 @@ g:ale_text_vale_options                               *g:ale_text_vale_options*
 
 
 -------------------------------------------------------------------------------
-7.8. Other Linter/Fixer Options                 *ale-other-integration-options*
+7.9. Other Linter/Fixer Options                 *ale-other-integration-options*
 
 ALE supports a very wide variety of tools. Other linter or fixer options are
 documented in additional help files.
@@ -3418,6 +3448,7 @@ documented in additional help files.
     gcc...................................|ale-ada-gcc|
     gnatpp................................|ale-ada-gnatpp|
     ada-language-server...................|ale-ada-language-server|
+    misspellings..................................|ale-ada-misspellings|
   ansible.................................|ale-ansible-options|
     ansible-language-server...............|ale-ansible-language-server|
     ansible-lint..........................|ale-ansible-ansible-lint|
@@ -3427,6 +3458,7 @@ documented in additional help files.
     secfixes-check........................|ale-apkbuild-secfixes-check|
   asciidoc................................|ale-asciidoc-options|
     cspell................................|ale-asciidoc-cspell|
+    misspellings..................................|ale-asciidoc-misspellings|
     write-good............................|ale-asciidoc-write-good|
     textlint..............................|ale-asciidoc-textlint|
     redpen................................|ale-asciidoc-redpen|
@@ -3468,6 +3500,7 @@ documented in additional help files.
     cquery................................|ale-c-cquery|
     cspell................................|ale-c-cspell|
     flawfinder............................|ale-c-flawfinder|
+    misspellings..................................|ale-c-misspellings|
     uncrustify............................|ale-c-uncrustify|
   c3......................................|ale-c3-options|
     c3lsp.................................|ale-c3-c3lsp|
@@ -3502,6 +3535,7 @@ documented in additional help files.
     cquery................................|ale-cpp-cquery|
     cspell................................|ale-cpp-cspell|
     flawfinder............................|ale-cpp-flawfinder|
+    misspellings..................................|ale-cpp-misspellings|
     uncrustify............................|ale-cpp-uncrustify|
   c#......................................|ale-cs-options|
     clang-format..........................|ale-cs-clangformat|
@@ -3512,11 +3546,13 @@ documented in additional help files.
     mcs...................................|ale-cs-mcs|
     mcsc..................................|ale-cs-mcsc|
     uncrustify............................|ale-cs-uncrustify|
+    misspellings..................................|ale-cs-misspellings|
   css.....................................|ale-css-options|
     cspell................................|ale-css-cspell|
     css-beautify..........................|ale-css-css-beautify|
     dprint................................|ale-css-dprint|
     fecs..................................|ale-css-fecs|
+    misspellings..................................|ale-css-misspellings|
     prettier..............................|ale-css-prettier|
     stylelint.............................|ale-css-stylelint|
     vscodecss.............................|ale-css-vscode|
@@ -3559,6 +3595,7 @@ documented in additional help files.
     dprint................................|ale-dockerfile-dprint|
     hadolint..............................|ale-dockerfile-hadolint|
   elixir..................................|ale-elixir-options|
+    misspellings..................................|ale-elixir-misspellings|
     mix...................................|ale-elixir-mix|
     mix_format............................|ale-elixir-mix-format|
     dialyxir..............................|ale-elixir-dialyxir|
@@ -3616,6 +3653,7 @@ documented in additional help files.
     golines...............................|ale-go-golines|
     gopls.................................|ale-go-gopls|
     govet.................................|ale-go-govet|
+    misspellings..................................|ale-go-misspellings|
     revive................................|ale-go-revive|
     staticcheck...........................|ale-go-staticcheck|
   go html template........................|ale-gohtmltmpl-options|
@@ -3647,6 +3685,7 @@ documented in additional help files.
     hindent...............................|ale-haskell-hindent|
     hlint.................................|ale-haskell-hlint|
     hls...................................|ale-haskell-hls|
+    misspellings..................................|ale-haskell-misspellings|
     stack-build...........................|ale-haskell-stack-build|
     stack-ghc.............................|ale-haskell-stack-ghc|
     stylish-haskell.......................|ale-haskell-stylish-haskell|
@@ -3658,6 +3697,7 @@ documented in additional help files.
     terraform-fmt.........................|ale-hcl-terraform-fmt|
   help....................................|ale-help-options|
     cspell................................|ale-help-cspell|
+    misspellings..................................|ale-help-misspellings|
   html....................................|ale-html-options|
     angular...............................|ale-html-angular|
     cspell................................|ale-html-cspell|
@@ -3666,6 +3706,7 @@ documented in additional help files.
     fecs..................................|ale-html-fecs|
     html-beautify.........................|ale-html-beautify|
     htmlhint..............................|ale-html-htmlhint|
+    misspellings..................................|ale-html-misspellings|
     prettier..............................|ale-html-prettier|
     rustywind.............................|ale-html-rustywind|
     stylelint.............................|ale-html-stylelint|
@@ -3697,6 +3738,7 @@ documented in additional help files.
     cspell................................|ale-java-cspell|
     javac.................................|ale-java-javac|
     google-java-format....................|ale-java-google-java-format|
+    misspellings..................................|ale-java-misspellings|
     pmd...................................|ale-java-pmd|
     javalsp...............................|ale-java-javalsp|
     eclipselsp............................|ale-java-eclipselsp|
@@ -3713,6 +3755,7 @@ documented in additional help files.
     importjs..............................|ale-javascript-importjs|
     jscs..................................|ale-javascript-jscs|
     jshint................................|ale-javascript-jshint|
+    misspellings..................................|ale-javascript-misspellings|
     prettier..............................|ale-javascript-prettier|
     prettier-eslint.......................|ale-javascript-prettier-eslint|
     prettier-standard.....................|ale-javascript-prettier-standard|
@@ -3729,6 +3772,7 @@ documented in additional help files.
     dprint................................|ale-json-dprint|
     eslint................................|ale-json-eslint|
     fixjson...............................|ale-json-fixjson|
+    misspellings..................................|ale-json-misspellings|
     pytool................................|ale-json-pytool|
     jsonlint..............................|ale-json-jsonlint|
     jq....................................|ale-json-jq|
@@ -3753,6 +3797,7 @@ documented in additional help files.
   latex...................................|ale-latex-options|
     cspell................................|ale-latex-cspell|
     write-good............................|ale-latex-write-good|
+    misspellings..................................|ale-latex-misspellings|
     textlint..............................|ale-latex-textlint|
   lean....................................|ale-lean-options|
     lake..................................|ale-lean-lake|
@@ -3772,6 +3817,7 @@ documented in additional help files.
     luac..................................|ale-lua-luac|
     luacheck..............................|ale-lua-luacheck|
     luafmt................................|ale-lua-luafmt|
+    misspellings..................................|ale-lua-misspellings|
     selene................................|ale-lua-selene|
     stylua................................|ale-lua-stylua|
   make....................................|ale-make-options|
@@ -3785,6 +3831,7 @@ documented in additional help files.
     marksman..............................|ale-markdown-marksman|
     mdformat..............................|ale-markdown-mdformat|
     mdl...................................|ale-markdown-mdl|
+    misspellings..................................|ale-markdown-misspellings|
     pandoc................................|ale-markdown-pandoc|
     prettier..............................|ale-markdown-prettier|
     pymarkdown............................|ale-markdown-pymarkdown|
@@ -3861,6 +3908,7 @@ documented in additional help files.
     cspell................................|ale-php-cspell|
     dprint................................|ale-php-dprint|
     langserver............................|ale-php-langserver|
+    misspellings..................................|ale-php-misspellings|
     phan..................................|ale-php-phan|
     phpactor..............................|ale-php-phpactor|
     phpcbf................................|ale-php-phpcbf|
@@ -3881,6 +3929,7 @@ documented in additional help files.
     ponyc.................................|ale-pony-ponyc|
   powershell..............................|ale-powershell-options|
     cspell................................|ale-powershell-cspell|
+    misspellings..................................|ale-powershell-misspellings|
     powershell............................|ale-powershell-powershell|
     psscriptanalyzer......................|ale-powershell-psscriptanalyzer|
   prolog..................................|ale-prolog-options|
@@ -3914,6 +3963,7 @@ documented in additional help files.
     flake8................................|ale-python-flake8|
     flakehell.............................|ale-python-flakehell|
     isort.................................|ale-python-isort|
+    misspellings..................................|ale-python-misspellings|
     mypy..................................|ale-python-mypy|
     prospector............................|ale-python-prospector|
     pycln.................................|ale-python-pycln|
@@ -3951,6 +4001,7 @@ documented in additional help files.
     refmt.................................|ale-reasonml-refmt|
   rego....................................|ale-rego-options|
     cspell................................|ale-rego-cspell|
+    misspellings..................................|ale-rego-misspellings|
     opacheck..............................|ale-rego-opa-check|
     opafmt................................|ale-rego-opa-fmt-fixer|
   rescript................................|ale-rescript-options|
@@ -3960,6 +4011,7 @@ documented in additional help files.
     kulala_fmt............................|ale-rest-kulala_fmt|
   restructuredtext........................|ale-restructuredtext-options|
     cspell................................|ale-restructuredtext-cspell|
+    misspellings..................................|ale-restructuredtext-misspellings|
     textlint..............................|ale-restructuredtext-textlint|
     write-good............................|ale-restructuredtext-write-good|
   robot...................................|ale-robot-options|
@@ -3972,6 +4024,7 @@ documented in additional help files.
     brakeman..............................|ale-ruby-brakeman|
     cspell................................|ale-ruby-cspell|
     debride...............................|ale-ruby-debride|
+    misspellings..................................|ale-ruby-misspellings|
     packwerk..............................|ale-ruby-packwerk|
     prettier..............................|ale-ruby-prettier|
     rails_best_practices..................|ale-ruby-rails_best_practices|
@@ -3988,6 +4041,7 @@ documented in additional help files.
     analyzer..............................|ale-rust-analyzer|
     cargo.................................|ale-rust-cargo|
     cspell................................|ale-rust-cspell|
+    misspellings..................................|ale-rust-misspellings|
     rls...................................|ale-rust-rls|
     rustc.................................|ale-rust-rustc|
     rustfmt...............................|ale-rust-rustfmt|
@@ -4000,6 +4054,7 @@ documented in additional help files.
   scala...................................|ale-scala-options|
     cspell................................|ale-scala-cspell|
     metals................................|ale-scala-metals|
+    misspellings..................................|ale-scala-misspellings|
     sbtserver.............................|ale-scala-sbtserver|
     scalafmt..............................|ale-scala-scalafmt|
     scalastyle............................|ale-scala-scalastyle|
@@ -4011,6 +4066,7 @@ documented in additional help files.
   sh......................................|ale-sh-options|
     bashate...............................|ale-sh-bashate|
     cspell................................|ale-sh-cspell|
+    misspellings..................................|ale-sh-misspellings|
     sh-language-server....................|ale-sh-language-server|
     shell.................................|ale-sh-shell|
     shellcheck............................|ale-sh-shellcheck|
@@ -4041,6 +4097,7 @@ documented in additional help files.
   swift...................................|ale-swift-options|
     apple-swift-format....................|ale-swift-apple-swift-format|
     cspell................................|ale-swift-cspell|
+    misspellings..................................|ale-swift-misspellings|
     sourcekitlsp..........................|ale-swift-sourcekitlsp|
   systemd.................................|ale-systemd-options|
     systemd-analyze.......................|ale-systemd-analyze|
@@ -4060,14 +4117,17 @@ documented in additional help files.
     cspell................................|ale-tex-cspell|
     lacheck...............................|ale-tex-lacheck|
     latexindent...........................|ale-tex-latexindent|
+    misspellings..................................|ale-tex-misspellings|
     tex-fmt...............................|ale-tex-tex-fmt|
     texlab................................|ale-tex-texlab|
     redpen................................|ale-tex-redpen|
   texinfo.................................|ale-texinfo-options|
     cspell................................|ale-texinfo-cspell|
+    misspellings..................................|ale-texinfo-misspellings|
     write-good............................|ale-texinfo-write-good|
   text....................................|ale-text-options|
     cspell................................|ale-text-cspell|
+    misspellings..................................|ale-text-misspellings|
     textlint..............................|ale-text-textlint|
     write-good............................|ale-text-write-good|
     redpen................................|ale-text-redpen|
@@ -4085,6 +4145,7 @@ documented in additional help files.
     deno..................................|ale-typescript-deno|
     dprint................................|ale-typescript-dprint|
     eslint................................|ale-typescript-eslint|
+    misspellings..................................|ale-typescript-misspellings|
     prettier..............................|ale-typescript-prettier|
     standard..............................|ale-typescript-standard|
     tslint................................|ale-typescript-tslint|
@@ -4122,6 +4183,7 @@ documented in additional help files.
   vue.....................................|ale-vue-options|
     cspell................................|ale-vue-cspell|
     dprint................................|ale-vue-dprint|
+    misspellings..................................|ale-vue-misspellings|
     prettier..............................|ale-vue-prettier|
     vls...................................|ale-vue-vls|
     volar.................................|ale-vue-volar|
@@ -4129,6 +4191,7 @@ documented in additional help files.
     naga..................................|ale-wgsl-naga|
   xhtml...................................|ale-xhtml-options|
     cspell................................|ale-xhtml-cspell|
+    misspellings..................................|ale-xhtml-misspellings|
     write-good............................|ale-xhtml-write-good|
   xml.....................................|ale-xml-options|
     dprint................................|ale-xml-dprint|

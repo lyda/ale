@@ -233,6 +233,12 @@ See |ale-cspell-options|
 
 
 ===============================================================================
+misspellings                                            *ale-rust-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 rls                                                              *ale-rust-rls*
 
                                               *ale-options.rust_rls_executable*

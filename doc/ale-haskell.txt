@@ -193,6 +193,12 @@ g:ale_haskell_hls_config
 
 
 ===============================================================================
+misspellings                                         *ale-haskell-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 stack-build                                           *ale-haskell-stack-build*
 
                                       *ale-options.haskell_stack_build_options*

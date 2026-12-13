@@ -3,6 +3,12 @@ ALE Elixir Integration                                     *ale-elixir-options*
 
 
 ===============================================================================
+misspellings                                          *ale-elixir-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 mix                                                            *ale-elixir-mix*
 
 The `mix` linter is disabled by default, as it can be too expensive to run.

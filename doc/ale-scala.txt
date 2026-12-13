@@ -38,6 +38,12 @@ g:ale_scala_metals_project_root
 
 
 ===============================================================================
+misspellings                                           *ale-scala-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 sbtserver                                                 *ale-scala-sbtserver*
 
 `sbtserver` requires a running ^1.1.x sbt shell to connect to. It will attempt

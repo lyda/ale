@@ -142,6 +142,12 @@ g:ale_java_google_java_format_options
 
 
 ===============================================================================
+misspellings                                            *ale-java-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 pmd                                                              *ale-java-pmd*
 
                                                  *ale-options.java_pmd_options*

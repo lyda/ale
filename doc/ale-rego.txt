@@ -9,6 +9,12 @@ See |ale-cspell-options|
 
 
 ===============================================================================
+misspellings                                            *ale-rego-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 opacheck                                                   *ale-rego-opa-check*
 
                                          *ale-options.rego_opacheck_executable*

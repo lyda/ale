@@ -71,6 +71,12 @@ g:ale_tex_latexindent_options
 
 
 ===============================================================================
+misspellings                                             *ale-tex-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 tex-fmt                                                       *ale-tex-tex-fmt*
 
                                            *ale-options.tex_tex_fmt_executable*

@@ -9,6 +9,12 @@ See |ale-cspell-options|
 
 
 ===============================================================================
+misspellings                                            *ale-text-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 textlint                                                    *ale-text-textlint*
 
 The options for the textlint linter are global because it does not make

@@ -92,6 +92,12 @@ g:ale_json_fixjson_use_global
 
 
 ===============================================================================
+misspellings                                            *ale-json-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 pytool                                                        *ale-json-pytool*
 
 Use python's json.tool module to reformat json.

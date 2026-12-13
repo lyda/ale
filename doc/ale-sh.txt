@@ -36,6 +36,12 @@ See |ale-cspell-options|
 
 
 ===============================================================================
+misspellings                                              *ale-sh-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 sh-language-server                                     *ale-sh-language-server*
 
                                     *ale-options.sh_language_server_executable*

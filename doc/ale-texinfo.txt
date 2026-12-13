@@ -9,6 +9,12 @@ See |ale-cspell-options|
 
 
 ===============================================================================
+misspellings                                         *ale-texinfo-misspellings*
+
+See |ale-misspellings-options|
+
+
+===============================================================================
 write-good                                             *ale-texinfo-write-good*
 
 See |ale-write-good-options|
